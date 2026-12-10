@@ -38,6 +38,7 @@ NAMES = {"L2": "L2", "Non-native Europarl": "NN", "TR": "TR1", "Europarl": "TR2"
 CORPORA = ["L2", "NN", "TR1", "TR2"]
 LANGUAGES = ["de", "es", "fr", "it"]
 META = ["corpus", "language", "afile", "group"]
+EXCLUDE = ["sentlength"]      # dropped from every calculation (treated like META)
 # ----------------------------
 
 
@@ -156,7 +157,7 @@ def main():
     plots, csvs = output_dirs(args.output)
     data = pd.read_csv(args.data_file)
     data["corpus"] = data["corpus"].map(NAMES)
-    feature_cols = [c for c in data.columns if c not in META]
+    feature_cols = [c for c in data.columns if c not in META + EXCLUDE]
     print(f"{len(data)} chunks, {len(feature_cols)} features")
 
     d = cohens_d(data, feature_cols)

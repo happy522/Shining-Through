@@ -36,7 +36,7 @@ from matplotlib.colors import BoundaryNorm, ListedColormap
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.feature_selection import f_classif
 
-from l1_feature_heatmap import CORPORA, DATA_FILE, LANGUAGES, META, NAMES, draw, output_dirs
+from l1_feature_heatmap import CORPORA, DATA_FILE, EXCLUDE, LANGUAGES, META, NAMES, draw, output_dirs
 
 # ---------- CONFIG ----------
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -99,7 +99,7 @@ def main():
     plots, csvs = output_dirs(args.output)
     data = pd.read_csv(args.data_file)
     data["corpus"] = data["corpus"].map(NAMES)
-    feature_cols = [c for c in data.columns if c not in META]
+    feature_cols = [c for c in data.columns if c not in META + EXCLUDE]
     print(f"{len(data)} chunks, {len(feature_cols)} features")
 
     F, P, RF = importance(data, feature_cols, args.trees)

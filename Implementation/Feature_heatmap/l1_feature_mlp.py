@@ -27,7 +27,7 @@ from sklearn.neural_network import MLPClassifier
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
-from l1_feature_heatmap import CORPORA, DATA_FILE, LANGUAGES, META, NAMES, output_dirs
+from l1_feature_heatmap import CORPORA, DATA_FILE, EXCLUDE, LANGUAGES, META, NAMES, output_dirs
 from l1_feature_importance import plot
 
 # ---------- CONFIG ----------
@@ -77,7 +77,7 @@ def main():
     plots, csvs = output_dirs(args.output)
     data = pd.read_csv(args.data_file)
     data["corpus"] = data["corpus"].map(NAMES)
-    feature_cols = [c for c in data.columns if c not in META]
+    feature_cols = [c for c in data.columns if c not in META + EXCLUDE]
 
     mlp_cols, perf = {}, {}
     for c in CORPORA:
