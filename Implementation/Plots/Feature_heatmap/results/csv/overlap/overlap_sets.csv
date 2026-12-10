@@ -1,0 +1,176 @@
+view,group,feature,n_top,top_in,type
+within_corpus,L2,lexTTR,3,"de, es, it",partly shared
+within_corpus,L2,lexdens,3,"de, es, it",partly shared
+within_corpus,L2,mdd,3,"de, fr, it",partly shared
+within_corpus,L2,mhd,3,"es, fr, it",partly shared
+within_corpus,L2,numcls,3,"de, es, fr",partly shared
+within_corpus,L2,possdet,3,"de, es, fr",partly shared
+within_corpus,L2,attrib,2,"fr, it",partly shared
+within_corpus,L2,ccomp,2,"de, it",partly shared
+within_corpus,L2,cconj,2,"es, fr",partly shared
+within_corpus,L2,finites,2,"es, it",partly shared
+within_corpus,L2,parataxis,2,"de, it",partly shared
+within_corpus,L2,ppron,2,"de, es",partly shared
+within_corpus,L2,comp,1,it,unique
+within_corpus,L2,copula,1,de,unique
+within_corpus,L2,demdets,1,fr,unique
+within_corpus,L2,deverbals,1,fr,unique
+within_corpus,L2,infs,1,fr,unique
+within_corpus,L2,mpred,1,fr,unique
+within_corpus,L2,nnargs,1,de,unique
+within_corpus,L2,relativ,1,es,unique
+within_corpus,L2,sconj,1,it,unique
+within_corpus,L2,sup,1,es,unique
+within_corpus,NN,deverbals,4,"de, es, fr, it",shared by all
+within_corpus,NN,lexdens,4,"de, es, fr, it",shared by all
+within_corpus,NN,finites,3,"de, es, fr",partly shared
+within_corpus,NN,mhd,3,"es, fr, it",partly shared
+within_corpus,NN,ppron,3,"de, es, fr",partly shared
+within_corpus,NN,attrib,2,"es, fr",partly shared
+within_corpus,NN,aux,2,"fr, it",partly shared
+within_corpus,NN,infs,2,"fr, it",partly shared
+within_corpus,NN,mdd,2,"es, fr",partly shared
+within_corpus,NN,nnargs,2,"de, es",partly shared
+within_corpus,NN,pverbals,2,"de, es",partly shared
+within_corpus,NN,acl,1,de,unique
+within_corpus,NN,aux:pass,1,de,unique
+within_corpus,NN,caus,1,it,unique
+within_corpus,NN,cconj,1,fr,unique
+within_corpus,NN,demdets,1,it,unique
+within_corpus,NN,epist,1,it,unique
+within_corpus,NN,indef,1,de,unique
+within_corpus,NN,lexTTR,1,it,unique
+within_corpus,NN,numcls,1,es,unique
+within_corpus,NN,pasttense,1,de,unique
+within_corpus,NN,sconj,1,it,unique
+within_corpus,TR1,attrib,4,"de, es, fr, it",shared by all
+within_corpus,TR1,lexdens,4,"de, es, fr, it",shared by all
+within_corpus,TR1,cconj,3,"es, fr, it",partly shared
+within_corpus,TR1,acl,2,"de, es",partly shared
+within_corpus,TR1,aux:pass,2,"de, it",partly shared
+within_corpus,TR1,infs,2,"de, fr",partly shared
+within_corpus,TR1,lexTTR,2,"es, it",partly shared
+within_corpus,TR1,mdd,2,"es, fr",partly shared
+within_corpus,TR1,mhd,2,"de, es",partly shared
+within_corpus,TR1,numcls,2,"de, it",partly shared
+within_corpus,TR1,ppron,2,"de, fr",partly shared
+within_corpus,TR1,pverbals,2,"de, it",partly shared
+within_corpus,TR1,relativ,2,"fr, it",partly shared
+within_corpus,TR1,ccomp,1,es,unique
+within_corpus,TR1,demdets,1,fr,unique
+within_corpus,TR1,deverbals,1,it,unique
+within_corpus,TR1,finites,1,fr,unique
+within_corpus,TR1,neg,1,fr,unique
+within_corpus,TR1,nnargs,1,de,unique
+within_corpus,TR1,nsubj:pass,1,it,unique
+within_corpus,TR1,pasttense,1,es,unique
+within_corpus,TR1,sup,1,es,unique
+within_corpus,TR2,attrib,3,"de, fr, it",partly shared
+within_corpus,TR2,demdets,3,"es, fr, it",partly shared
+within_corpus,TR2,lexdens,3,"de, es, fr",partly shared
+within_corpus,TR2,mdd,3,"es, fr, it",partly shared
+within_corpus,TR2,ppron,3,"de, es, it",partly shared
+within_corpus,TR2,pverbals,3,"de, es, it",partly shared
+within_corpus,TR2,ccomp,2,"es, fr",partly shared
+within_corpus,TR2,cconj,2,"de, it",partly shared
+within_corpus,TR2,finites,2,"de, es",partly shared
+within_corpus,TR2,mhd,2,"de, it",partly shared
+within_corpus,TR2,numcls,2,"de, it",partly shared
+within_corpus,TR2,parataxis,2,"es, it",partly shared
+within_corpus,TR2,acl,1,de,unique
+within_corpus,TR2,aux,1,es,unique
+within_corpus,TR2,epist,1,fr,unique
+within_corpus,TR2,infs,1,fr,unique
+within_corpus,TR2,lexTTR,1,fr,unique
+within_corpus,TR2,neg,1,fr,unique
+within_corpus,TR2,pasttense,1,it,unique
+within_corpus,TR2,possdet,1,fr,unique
+within_corpus,TR2,relativ,1,de,unique
+within_corpus,TR2,xcomp,1,es,unique
+within_language,de,lexdens,4,"L2, NN, TR1, TR2",shared by all
+within_language,de,ppron,4,"L2, NN, TR1, TR2",shared by all
+within_language,de,acl,3,"NN, TR1, TR2",partly shared
+within_language,de,nnargs,3,"L2, NN, TR1",partly shared
+within_language,de,numcls,3,"L2, TR1, TR2",partly shared
+within_language,de,pverbals,3,"NN, TR1, TR2",partly shared
+within_language,de,attrib,2,"TR1, TR2",partly shared
+within_language,de,aux:pass,2,"NN, TR1",partly shared
+within_language,de,finites,2,"NN, TR2",partly shared
+within_language,de,mhd,2,"TR1, TR2",partly shared
+within_language,de,ccomp,1,L2,unique
+within_language,de,cconj,1,TR2,unique
+within_language,de,copula,1,L2,unique
+within_language,de,deverbals,1,NN,unique
+within_language,de,indef,1,NN,unique
+within_language,de,infs,1,TR1,unique
+within_language,de,lexTTR,1,L2,unique
+within_language,de,mdd,1,L2,unique
+within_language,de,parataxis,1,L2,unique
+within_language,de,pasttense,1,NN,unique
+within_language,de,possdet,1,L2,unique
+within_language,de,relativ,1,TR2,unique
+within_language,es,lexdens,4,"L2, NN, TR1, TR2",shared by all
+within_language,es,finites,3,"L2, NN, TR2",partly shared
+within_language,es,mdd,3,"NN, TR1, TR2",partly shared
+within_language,es,mhd,3,"L2, NN, TR1",partly shared
+within_language,es,ppron,3,"L2, NN, TR2",partly shared
+within_language,es,attrib,2,"NN, TR1",partly shared
+within_language,es,ccomp,2,"TR1, TR2",partly shared
+within_language,es,cconj,2,"L2, TR1",partly shared
+within_language,es,lexTTR,2,"L2, TR1",partly shared
+within_language,es,numcls,2,"L2, NN",partly shared
+within_language,es,pverbals,2,"NN, TR2",partly shared
+within_language,es,sup,2,"L2, TR1",partly shared
+within_language,es,acl,1,TR1,unique
+within_language,es,aux,1,TR2,unique
+within_language,es,demdets,1,TR2,unique
+within_language,es,deverbals,1,NN,unique
+within_language,es,nnargs,1,NN,unique
+within_language,es,parataxis,1,TR2,unique
+within_language,es,pasttense,1,TR1,unique
+within_language,es,possdet,1,L2,unique
+within_language,es,relativ,1,L2,unique
+within_language,es,xcomp,1,TR2,unique
+within_language,fr,attrib,4,"L2, NN, TR1, TR2",shared by all
+within_language,fr,infs,4,"L2, NN, TR1, TR2",shared by all
+within_language,fr,mdd,4,"L2, NN, TR1, TR2",shared by all
+within_language,fr,cconj,3,"L2, NN, TR1",partly shared
+within_language,fr,demdets,3,"L2, TR1, TR2",partly shared
+within_language,fr,lexdens,3,"NN, TR1, TR2",partly shared
+within_language,fr,deverbals,2,"L2, NN",partly shared
+within_language,fr,finites,2,"NN, TR1",partly shared
+within_language,fr,mhd,2,"L2, NN",partly shared
+within_language,fr,neg,2,"TR1, TR2",partly shared
+within_language,fr,possdet,2,"L2, TR2",partly shared
+within_language,fr,ppron,2,"NN, TR1",partly shared
+within_language,fr,aux,1,NN,unique
+within_language,fr,ccomp,1,TR2,unique
+within_language,fr,epist,1,TR2,unique
+within_language,fr,lexTTR,1,TR2,unique
+within_language,fr,mpred,1,L2,unique
+within_language,fr,numcls,1,L2,unique
+within_language,fr,relativ,1,TR1,unique
+within_language,it,attrib,3,"L2, TR1, TR2",partly shared
+within_language,it,lexTTR,3,"L2, NN, TR1",partly shared
+within_language,it,lexdens,3,"L2, NN, TR1",partly shared
+within_language,it,mhd,3,"L2, NN, TR2",partly shared
+within_language,it,cconj,2,"TR1, TR2",partly shared
+within_language,it,demdets,2,"NN, TR2",partly shared
+within_language,it,deverbals,2,"NN, TR1",partly shared
+within_language,it,mdd,2,"L2, TR2",partly shared
+within_language,it,numcls,2,"TR1, TR2",partly shared
+within_language,it,parataxis,2,"L2, TR2",partly shared
+within_language,it,pverbals,2,"TR1, TR2",partly shared
+within_language,it,sconj,2,"L2, NN",partly shared
+within_language,it,aux,1,NN,unique
+within_language,it,aux:pass,1,TR1,unique
+within_language,it,caus,1,NN,unique
+within_language,it,ccomp,1,L2,unique
+within_language,it,comp,1,L2,unique
+within_language,it,epist,1,NN,unique
+within_language,it,finites,1,L2,unique
+within_language,it,infs,1,NN,unique
+within_language,it,nsubj:pass,1,TR1,unique
+within_language,it,pasttense,1,TR2,unique
+within_language,it,ppron,1,TR2,unique
+within_language,it,relativ,1,TR1,unique
