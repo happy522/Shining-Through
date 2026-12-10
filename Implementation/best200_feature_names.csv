@@ -1,0 +1,201 @@
+rank,column,family,component,feature,description,F_L2,F_NN,F_TR1,F_TR2,topic_R2
+1,cfg_rules__rule_ROOT_to_S,constituency,cfg_rules,rule:ROOT -> S,constituency rule ROOT -> S,64.98,10.37,142.32,61.59,0.0395
+2,cfg_paths__path_ROOT_S_VP,constituency,cfg_paths,path:ROOT>S>VP,constituent path ROOT > S > VP (parent > child > grandchild),78.08,5.38,130.59,58.39,0.0239
+3,fw_pos__n3_C_P_EOS,function words,fw_pos,n3:C P </s>,"function-word skeleton 'C P [sentence end]' (function words as Penn tags, C = content word, P = punctuation)",67.14,16.76,95.11,58.95,0.0338
+4,delex_n2__n2_i_VERB,delexicalised text,delex_n2,n2:i VERB,"delexicalised text (content words -> POS, function words kept): 'i VERB'",37.97,46.53,0.93,1.99,0.0371
+5,delex_n3__n3_BOS_PUNCT_i,delexicalised text,delex_n3,n3:<s> PUNCT i,"delexicalised text (content words -> POS, function words kept): '[sentence start] PUNCT i'",,49.71,,0.45,0.0491
+6,cfg_rules__rule_ADVP_to_RB,constituency,cfg_rules,rule:ADVP -> RB,constituency rule ADVP -> RB,16.34,19.33,17.23,27.3,0.0311
+7,fw_ngrams__n3_BOS_i_in,function words,fw_ngrams,n3:<s> i in,function words '[sentence start] i in' in a row once content words are removed,0.3,17.04,2.0,0.58,0.0336
+8,pos_n2__n2_ADV_ADV,POS n-grams,pos_n2,n2:ADV ADV,part-of-speech sequence 'ADV ADV',7.16,3.88,18.08,21.96,0.0382
+9,fw_ngrams__n2_i_that,function words,fw_ngrams,n2:i that,function words 'i that' in a row once content words are removed,40.89,15.33,2.43,1.11,0.0159
+10,cfg_paths__path_NP_VP_PP,constituency,cfg_paths,path:NP>VP>PP,constituent path NP > VP > PP (parent > child > grandchild),0.79,18.1,53.76,3.87,0.0173
+11,fw_pos__n2_P_PRP,function words,fw_pos,n2:P PRP,"function-word skeleton 'P PRP' (function words as Penn tags, C = content word, P = punctuation)",55.4,22.24,24.56,5.35,0.0191
+12,fw_ngrams__n2_BOS_i,function words,fw_ngrams,n2:<s> i,function words '[sentence start] i' in a row once content words are removed,16.17,30.16,1.28,2.14,0.0339
+13,delex_n3__n3_the_NOUN_of,delexicalised text,delex_n3,n3:the NOUN of,"delexicalised text (content words -> POS, function words kept): 'the NOUN of'",2.2,12.24,17.29,21.43,0.0375
+14,delex_n2__n2_BOS_we,delexicalised text,delex_n2,n2:<s> we,"delexicalised text (content words -> POS, function words kept): '[sentence start] we'",4.35,2.98,51.45,2.44,0.0212
+15,delex_n3__n3_PUNCT_i_VERB,delexicalised text,delex_n3,n3:PUNCT i VERB,"delexicalised text (content words -> POS, function words kept): 'PUNCT i VERB'",10.89,58.71,0.64,3.81,0.0395
+16,fw_pos__n2_C_WDT,function words,fw_pos,n2:C WDT,"function-word skeleton 'C WDT' (function words as Penn tags, C = content word, P = punctuation)",23.76,0.94,22.34,11.64,0.0108
+17,fw_pos__n3_C_P_PRP,function words,fw_pos,n3:C P PRP,"function-word skeleton 'C P PRP' (function words as Penn tags, C = content word, P = punctuation)",58.2,8.98,24.57,4.78,0.0212
+18,cfg_paths__path_ROOT_S_NP,constituency,cfg_paths,path:ROOT>S>NP,constituent path ROOT > S > NP (parent > child > grandchild),70.22,6.98,120.5,44.72,0.0269
+19,delex_n2__n2_because_i,delexicalised text,delex_n2,n2:because i,"delexicalised text (content words -> POS, function words kept): 'because i'",9.48,32.41,,2.24,0.0123
+20,dep_dirdist__dd_acl_R_1,dependency n-grams,dep_dirdist,dd:acl|R|1,"'acl' dependent after (right of) its head, adjacent (distance 1)",0.93,15.24,33.81,3.79,0.0227
+21,cfg_paths__path_S_VP_ADVP,constituency,cfg_paths,path:S>VP>ADVP,constituent path S > VP > ADVP (parent > child > grandchild),16.41,9.37,8.55,24.45,0.0238
+22,deprel_n3__n3_BOS_advmod_punct,dependency n-grams,deprel_n3,n3:<s> advmod punct,dependency relations of consecutive words '[sentence start] advmod punct',51.66,2.24,18.58,6.48,0.0101
+23,cfg_rules__rule_S_to_ADVP_NP_VP,constituency,cfg_rules,rule:S -> ADVP NP VP .,constituency rule S -> ADVP NP VP .,20.16,1.94,33.43,2.82,0.0106
+24,pos_n3__n3_ADJ_NOUN_NOUN,POS n-grams,pos_n3,n3:ADJ NOUN NOUN,part-of-speech sequence 'ADJ NOUN NOUN',3.96,3.94,35.19,11.84,0.043
+25,delex_n4__n4_BOS_PUNCT_i_VERB,delexicalised text,delex_n4,n4:<s> PUNCT i VERB,"delexicalised text (content words -> POS, function words kept): '[sentence start] PUNCT i VERB'",,49.35,,,0.0447
+26,dep_dirdist__dd_det_L_1,dependency n-grams,dep_dirdist,dd:det|L|1,"'det' dependent before (left of) its head, adjacent (distance 1)",7.49,27.35,33.45,7.56,0.0391
+27,grel__gr_VERB_advmod_ADV_L,dependency trees,grel,gr:VERB>advmod>ADV|L,"ADV attached to a VERB as 'advmod', placed before the VERB",9.42,14.14,22.44,18.9,0.0385
+28,deprel_n2__n2_acl_case,dependency n-grams,deprel_n2,n2:acl case,dependency relations of consecutive words 'acl case',1.23,18.67,51.95,2.94,0.0167
+29,pos_n2__n2_NOUN_ADV,POS n-grams,pos_n2,n2:NOUN ADV,part-of-speech sequence 'NOUN ADV',3.75,4.7,9.31,9.89,0.019
+30,fw_pos__n2_CC_C,function words,fw_pos,n2:CC C,"function-word skeleton 'CC C' (function words as Penn tags, C = content word, P = punctuation)",11.78,5.23,13.33,12.13,0.0493
+31,fw_pos__n3_C_C_C,function words,fw_pos,n3:C C C,"function-word skeleton 'C C C' (function words as Penn tags, C = content word, P = punctuation)",12.3,0.42,33.21,15.84,0.0448
+32,cfg_rules__rule_NP_to_NP_VP,constituency,cfg_rules,rule:NP -> NP VP,constituency rule NP -> NP VP,1.22,19.13,37.43,4.52,0.0285
+33,cfg_rules__rule_SBAR_to_S,constituency,cfg_rules,rule:SBAR -> S,constituency rule SBAR -> S,5.54,4.48,1.55,10.93,0.0162
+34,fw_ngrams__n2_that_the,function words,fw_ngrams,n2:that the,function words 'that the' in a row once content words are removed,9.3,5.72,6.33,5.16,0.0137
+35,dep_dirdist__dd_parataxis_R_9,dependency n-grams,dep_dirdist,dd:parataxis|R|9+,"'parataxis' dependent after (right of) its head, 9 or more words away",15.65,3.92,9.66,17.43,0.0135
+36,deprel_n3__n3_BOS_punct_nsubj,dependency n-grams,deprel_n3,n3:<s> punct nsubj,dependency relations of consecutive words '[sentence start] punct nsubj',0.9,56.23,0.42,0.67,0.0488
+37,cfg_rules__rule_PP_to_POS_NP,constituency,cfg_rules,rule:PP -> POS NP,constituency rule PP -> POS NP,0.97,0.97,1.29,,0.0049
+38,delex_n3__n3_this_NOUN_because,delexicalised text,delex_n3,n3:this NOUN because,"delexicalised text (content words -> POS, function words kept): 'this NOUN because'",1.3,52.04,1.58,2.53,0.0238
+39,pos_n2__n2_PUNCT_ADP,POS n-grams,pos_n2,n2:PUNCT ADP,part-of-speech sequence 'PUNCT ADP',12.96,3.08,47.25,10.07,0.0133
+40,delex_n3__n3_PROPN_s_NOUN,delexicalised text,delex_n3,n3:PROPN ’s NOUN,"delexicalised text (content words -> POS, function words kept): 'PROPN ’s NOUN'",,3.55,5.72,,0.0116
+41,cfg_rules__rule_PP_to_ADVP_IN_NP,constituency,cfg_rules,rule:PP -> ADVP IN NP,constituency rule PP -> ADVP IN NP,9.94,2.9,6.15,3.6,0.0079
+42,delex_n2__n2_of_PROPN,delexicalised text,delex_n2,n2:of PROPN,"delexicalised text (content words -> POS, function words kept): 'of PROPN'",3.32,5.91,48.95,0.52,0.0214
+43,fw_pos__n2_VBD_C,function words,fw_pos,n2:VBD C,"function-word skeleton 'VBD C' (function words as Penn tags, C = content word, P = punctuation)",1.05,7.06,61.87,2.41,0.0116
+44,dep_subtrees__st_VERB_cc_H_obj_conj,dependency trees,dep_subtrees,st:VERB[cc H obj conj],VERB with its dependents in this order: cc H obj conj (H = the VERB itself),1.72,3.07,1.33,1.01,0.0089
+45,pos_n2__n2_ADV_VERB,POS n-grams,pos_n2,n2:ADV VERB,part-of-speech sequence 'ADV VERB',9.26,6.24,10.42,22.86,0.0195
+46,pos_n2__n2_VERB_NOUN,POS n-grams,pos_n2,n2:VERB NOUN,part-of-speech sequence 'VERB NOUN',11.98,1.69,41.06,0.24,0.0366
+47,pos_n3__n3_PUNCT_PRON_AUX,POS n-grams,pos_n3,n3:PUNCT PRON AUX,part-of-speech sequence 'PUNCT PRON AUX',29.58,5.92,1.16,12.88,0.0184
+48,cfg_rules__rule_S_to_S_S,constituency,cfg_rules,rule:S -> S : S .,constituency rule S -> S : S .,8.49,0.2,9.57,17.87,0.0093
+49,dep_subtrees__st_VERB_nsubj_pass_aux_aux_pass_H,dependency trees,dep_subtrees,st:VERB[nsubj:pass aux aux:pass H],VERB with its dependents in this order: nsubj:pass aux aux:pass H (H = the VERB itself),1.37,0.71,1.66,1.39,0.0072
+50,pos_n3__n3_NOUN_PUNCT_EOS,POS n-grams,pos_n3,n3:NOUN PUNCT </s>,part-of-speech sequence 'NOUN PUNCT [sentence end]',30.04,7.29,73.79,18.55,0.0304
+51,fw_char__c4_on,function words,fw_char,c4:_on_,letters '_on_' inside function words (_ = word boundary),10.98,0.27,9.91,9.93,0.0336
+52,deprel_n2__n2_punct_advcl,dependency n-grams,deprel_n2,n2:punct advcl,dependency relations of consecutive words 'punct advcl',3.59,1.31,18.19,14.56,0.0086
+53,cfg_rules__rule_ADVP_to_IN_RB,constituency,cfg_rules,rule:ADVP -> IN RB,constituency rule ADVP -> IN RB,2.06,2.19,6.89,2.01,0.0052
+54,delex_n2__n2_that_s,delexicalised text,delex_n2,n2:that ’s,"delexicalised text (content words -> POS, function words kept): 'that ’s'",,16.64,,,0.0067
+55,delex_n2__n2_we_VERB,delexicalised text,delex_n2,n2:we VERB,"delexicalised text (content words -> POS, function words kept): 'we VERB'",14.02,10.8,61.02,6.91,0.038
+56,clause__cl_act_main,dependency trees,clause,cl:act:main,share of active main clauses,60.74,5.39,12.42,45.05,0.0282
+57,grel__gr_VERB_obl_NUM_R,dependency trees,grel,gr:VERB>obl>NUM|R,"NUM attached to a VERB as 'obl', placed after the VERB",0.6,3.38,8.67,0.13,0.0051
+58,fw_ngrams__n3_the_of_the,function words,fw_ngrams,n3:the of the,function words 'the of the' in a row once content words are removed,6.92,9.24,8.66,8.48,0.032
+59,delex_n4__n4_NOUN_NOUN_PUNCT_EOS,delexicalised text,delex_n4,n4:NOUN NOUN PUNCT </s>,"delexicalised text (content words -> POS, function words kept): 'NOUN NOUN PUNCT [sentence end]'",2.74,2.62,41.79,16.39,0.0298
+60,fw_char__c2_ha,function words,fw_char,c2:ha,letters 'ha' inside function words (_ = word boundary),20.65,3.77,48.85,8.5,0.0497
+61,deprel_n3__n3_compound_cc_compound,dependency n-grams,deprel_n3,n3:compound cc compound,dependency relations of consecutive words 'compound cc compound',1.09,17.78,2.5,0.38,0.0181
+62,cfg_rules__rule_S_to_PP_NP_VP,constituency,cfg_rules,rule:S -> PP NP VP .,constituency rule S -> PP NP VP .,21.58,10.51,21.55,4.17,0.0081
+63,dep_paths__p_acl_obl_agent,dependency trees,dep_paths,p:acl/obl:agent,a 'obl:agent' dependent of a word that is itself 'acl',4.77,15.2,15.12,2.53,0.0103
+64,fw_char__c2,function words,fw_char,c2:_’,letters '_’' inside function words (_ = word boundary),,32.82,16.14,,0.0149
+65,delex_n4__n4_the_NOUN_PUNCT_which,delexicalised text,delex_n4,n4:the NOUN PUNCT which,"delexicalised text (content words -> POS, function words kept): 'the NOUN PUNCT which'",4.75,0.67,0.95,1.38,0.0035
+66,pos_n3__n3_ADJ_NOUN_PUNCT,POS n-grams,pos_n3,n3:ADJ NOUN PUNCT,part-of-speech sequence 'ADJ NOUN PUNCT',4.1,1.2,24.07,2.68,0.0262
+67,grel__gr_NOUN_acl_VERB_R,dependency trees,grel,gr:NOUN>acl>VERB|R,"VERB attached to a NOUN as 'acl', placed after the NOUN",2.61,21.29,40.74,5.57,0.0212
+68,cfg_paths__path_WHNP_WHPP_WHNP,constituency,cfg_paths,path:WHNP>WHPP>WHNP,constituent path WHNP > WHPP > WHNP (parent > child > grandchild),2.11,2.61,0.11,0.12,0.0064
+69,fw_context__ctx_i_nsubj_ADJ,function words,fw_context,ctx:i|nsubj|ADJ,'i' used as 'nsubj' of a ADJ,3.22,2.21,2.95,2.42,0.013
+70,deprel_n1__n1_parataxis,dependency n-grams,deprel_n1,n1:parataxis,share of words with the dependency relation 'parataxis',20.89,4.9,6.93,27.04,0.0177
+71,cfg_rules__rule_NP_to_NNS,constituency,cfg_rules,rule:NP -> NNS,constituency rule NP -> NNS,10.71,7.81,6.49,0.94,0.0305
+72,fw_context__ctx_that_det_NOUN,function words,fw_context,ctx:that|det|NOUN,'that' used as 'det' of a NOUN,4.37,6.67,1.75,17.48,0.0087
+73,fw_pos__n2_C_VBD,function words,fw_pos,n2:C VBD,"function-word skeleton 'C VBD' (function words as Penn tags, C = content word, P = punctuation)",0.4,4.52,64.21,1.02,0.0079
+74,deprel_n2__n2_punct_case,dependency n-grams,deprel_n2,n2:punct case,dependency relations of consecutive words 'punct case',13.66,3.45,49.8,12.78,0.0152
+75,deprel_n2__n2_obj_ccomp,dependency n-grams,deprel_n2,n2:obj ccomp,dependency relations of consecutive words 'obj ccomp',0.8,3.64,0.57,0.54,0.0052
+76,pos_n3__n3_NOUN_NOUN_AUX,POS n-grams,pos_n3,n3:NOUN NOUN AUX,part-of-speech sequence 'NOUN NOUN AUX',0.25,1.14,47.53,13.01,0.0152
+77,delex_n1__n1_s,delexicalised text,delex_n1,n1:’s,frequency of the function word '’s' (delexicalised unigram),,30.74,13.64,,0.0153
+78,delex_n2__n2_PUNCT_s,delexicalised text,delex_n2,n2:PUNCT s,"delexicalised text (content words -> POS, function words kept): 'PUNCT s'",6.21,15.49,0.96,12.23,0.0087
+79,fw_char__c3_s,function words,fw_char,c3:_’s,letters '_’s' inside function words (_ = word boundary),,31.7,11.87,,0.0146
+80,fw_char__c3_ate,function words,fw_char,c3:ate,letters 'ate' inside function words (_ = word boundary),1.99,1.92,2.82,0.38,0.0058
+81,fw_ngrams__n2_of_the,function words,fw_ngrams,n2:of the,function words 'of the' in a row once content words are removed,6.75,10.79,14.69,11.9,0.0433
+82,fw_pos__n2_BOS_C,function words,fw_pos,n2:<s> C,"function-word skeleton '[sentence start] C' (function words as Penn tags, C = content word, P = punctuation)",31.52,9.71,40.69,6.42,0.0172
+83,deprel_n3__n3_punct_nsubj_aux,dependency n-grams,deprel_n3,n3:punct nsubj aux,dependency relations of consecutive words 'punct nsubj aux',30.12,1.01,2.02,6.92,0.0152
+84,cfg_paths__path_PP_NP_VP,constituency,cfg_paths,path:PP>NP>VP,constituent path PP > NP > VP (parent > child > grandchild),1.47,14.82,20.31,6.28,0.0167
+85,grel__gr_NOUN_amod_VERB_L,dependency trees,grel,gr:NOUN>amod>VERB|L,"VERB attached to a NOUN as 'amod', placed before the NOUN",11.96,5.89,48.65,2.35,0.0312
+86,cfg_paths__path_S_S_PP,constituency,cfg_paths,path:S>S>PP,constituent path S > S > PP (parent > child > grandchild),22.64,1.43,3.04,2.34,0.0079
+87,cfg_rules__rule_NP_to_NP_SBAR,constituency,cfg_rules,rule:NP -> NP SBAR,constituency rule NP -> NP SBAR,24.77,0.7,23.11,14.08,0.0163
+88,fw_context__ctx_something_root_ROOT,function words,fw_context,ctx:something|root|ROOT,'something' used as 'root' of a ROOT,0.58,2.16,3.22,1.47,0.0041
+89,delex_n4__n4_PROPN_s_ADJ_NOUN,delexicalised text,delex_n4,n4:PROPN ’s ADJ NOUN,"delexicalised text (content words -> POS, function words kept): 'PROPN ’s ADJ NOUN'",,0.82,2.12,,0.0103
+90,fw_ngrams__n2_the_s,function words,fw_ngrams,n2:the ’s,function words 'the ’s' in a row once content words are removed,,4.24,3.34,,0.0157
+91,delex_n2__n2_PUNCT_we,delexicalised text,delex_n2,n2:PUNCT we,"delexicalised text (content words -> POS, function words kept): 'PUNCT we'",15.49,3.56,47.44,1.36,0.0147
+92,fw_context__ctx_was_cop_VERB,function words,fw_context,ctx:was|cop|VERB,'was' used as 'cop' of a VERB,0.34,0.18,2.6,1.06,0.0094
+93,delex_n3__n3_the_NOUN_on,delexicalised text,delex_n3,n3:the NOUN on,"delexicalised text (content words -> POS, function words kept): 'the NOUN on'",0.37,4.05,0.61,3.3,0.0111
+94,delex_n2__n2_that_NOUN,delexicalised text,delex_n2,n2:that NOUN,"delexicalised text (content words -> POS, function words kept): 'that NOUN'",3.6,3.92,6.43,8.39,0.0141
+95,delex_n2__n2_NOUN_which,delexicalised text,delex_n2,n2:NOUN which,"delexicalised text (content words -> POS, function words kept): 'NOUN which'",10.59,12.58,3.93,13.23,0.0113
+96,cfg_rules__rule_NP_to_NN_S,constituency,cfg_rules,rule:NP -> NN S,constituency rule NP -> NN S,0.27,0.65,0.19,3.14,0.0053
+97,fw_char__c3_as,function words,fw_char,c3:as_,letters 'as_' inside function words (_ = word boundary),2.81,8.19,27.37,2.02,0.0118
+98,fw_context__ctx_that_nsubj_VERB,function words,fw_context,ctx:that|nsubj|VERB,'that' used as 'nsubj' of a VERB,23.35,1.27,27.21,0.74,0.0067
+99,delex_n2__n2_NOUN_that,delexicalised text,delex_n2,n2:NOUN that,"delexicalised text (content words -> POS, function words kept): 'NOUN that'",35.63,0.98,31.23,1.36,0.0205
+100,delex_n3__n3_ADJ_NOUN_PUNCT,delexicalised text,delex_n3,n3:ADJ NOUN PUNCT,"delexicalised text (content words -> POS, function words kept): 'ADJ NOUN PUNCT'",4.12,1.2,24.44,2.7,0.0264
+101,deprel_n2__n2_BOS_advcl,dependency n-grams,deprel_n2,n2:<s> advcl,dependency relations of consecutive words '[sentence start] advcl',0.21,0.3,10.15,1.9,0.0056
+102,delex_n3__n3_the_NOUN_VERB,delexicalised text,delex_n3,n3:the NOUN VERB,"delexicalised text (content words -> POS, function words kept): 'the NOUN VERB'",2.81,6.5,16.06,3.23,0.0134
+103,deprel_n2__n2_nsubj_pass_case,dependency n-grams,deprel_n2,n2:nsubj:pass case,dependency relations of consecutive words 'nsubj:pass case',0.53,3.58,41.03,5.4,0.0089
+104,deprel_n2__n2_det_compound,dependency n-grams,deprel_n2,n2:det compound,dependency relations of consecutive words 'det compound',7.87,12.89,28.19,14.19,0.0478
+105,fw_pos__n3_C_C_VBD,function words,fw_pos,n3:C C VBD,"function-word skeleton 'C C VBD' (function words as Penn tags, C = content word, P = punctuation)",0.46,1.67,50.94,0.74,0.0106
+106,cfg_paths__path_S_NP_PP,constituency,cfg_paths,path:S>NP>PP,constituent path S > NP > PP (parent > child > grandchild),2.02,3.38,43.54,9.92,0.0197
+107,fw_pos__n2_C_P,function words,fw_pos,n2:C P,"function-word skeleton 'C P' (function words as Penn tags, C = content word, P = punctuation)",34.63,29.05,2.27,18.24,0.0326
+108,pos_n3__n3_NUM_PUNCT_AUX,POS n-grams,pos_n3,n3:NUM PUNCT AUX,part-of-speech sequence 'NUM PUNCT AUX',,1.17,3.44,1.16,0.0064
+109,cfg_paths__path_S_NP_NP,constituency,cfg_paths,path:S>NP>NP,constituent path S > NP > NP (parent > child > grandchild),5.12,1.06,35.15,2.58,0.0134
+110,dep_subtrees__st_NOUN_compound_H,dependency trees,dep_subtrees,st:NOUN[compound H],NOUN with its dependents in this order: compound H (H = the NOUN itself),1.48,6.73,25.68,7.07,0.0342
+111,dep_paths__p3_nsubj_pass_nmod_compound,dependency trees,dep_paths,p3:nsubj:pass/nmod/compound,relation path 'nsubj:pass' > 'nmod' > 'compound' (grandparent > parent > child),1.04,1.36,20.95,1.36,0.0114
+112,delex_n2__n2_PUNCT_in,delexicalised text,delex_n2,n2:PUNCT in,"delexicalised text (content words -> POS, function words kept): 'PUNCT in'",11.91,2.3,19.96,3.71,0.007
+113,fw_char__c4_s,function words,fw_char,c4:_’s_,letters '_’s_' inside function words (_ = word boundary),,31.1,11.65,,0.0144
+114,delex_n3__n3_BOS_ADV_PUNCT,delexicalised text,delex_n3,n3:<s> ADV PUNCT,"delexicalised text (content words -> POS, function words kept): '[sentence start] ADV PUNCT'",51.22,2.34,18.27,6.26,0.0097
+115,delex_n3__n3_PROPN_s_ADJ,delexicalised text,delex_n3,n3:PROPN ’s ADJ,"delexicalised text (content words -> POS, function words kept): 'PROPN ’s ADJ'",,1.58,2.09,,0.0106
+116,delex_n3__n3_as_an_NOUN,delexicalised text,delex_n3,n3:as an NOUN,"delexicalised text (content words -> POS, function words kept): 'as an NOUN'",3.12,0.57,0.99,0.41,0.0045
+117,delex_n2__n2_BOS_that,delexicalised text,delex_n2,n2:<s> that,"delexicalised text (content words -> POS, function words kept): '[sentence start] that'",3.58,4.09,0.13,13.83,0.0077
+118,fw_ngrams__n3_to_the_of,function words,fw_ngrams,n3:to the of,function words 'to the of' in a row once content words are removed,0.93,4.96,10.03,7.09,0.015
+119,dep_paths__p3_advmod_advcl_cop,dependency trees,dep_paths,p3:advmod/advcl/cop,relation path 'advmod' > 'advcl' > 'cop' (grandparent > parent > child),7.68,2.83,0.26,7.76,0.0117
+120,cfg_rules__rule_WHNP_to_WDT,constituency,cfg_rules,rule:WHNP -> WDT,constituency rule WHNP -> WDT,22.31,2.97,14.28,14.12,0.0121
+121,cfg_rules__rule_NP_to_ADJP_NN_NNS,constituency,cfg_rules,rule:NP -> ADJP NN NNS,constituency rule NP -> ADJP NN NNS,0.39,1.97,8.4,1.85,0.0082
+122,deprel_n1__n1_cc,dependency n-grams,deprel_n1,n1:cc,share of words with the dependency relation 'cc',13.64,19.03,8.16,13.89,0.0274
+123,pos_n2__n2_NOUN_AUX,POS n-grams,pos_n2,n2:NOUN AUX,part-of-speech sequence 'NOUN AUX',2.74,4.59,71.49,8.82,0.0304
+124,cfg_rules__rule_NP_to_NP_ADJP,constituency,cfg_rules,"rule:NP -> NP , ADJP","constituency rule NP -> NP , ADJP",2.78,1.14,6.43,1.68,0.0087
+125,fw_pos__n3_C_VBD_C,function words,fw_pos,n3:C VBD C,"function-word skeleton 'C VBD C' (function words as Penn tags, C = content word, P = punctuation)",0.47,4.14,59.05,1.29,0.0065
+126,fw_char__c2_as,function words,fw_char,c2:as,letters 'as' inside function words (_ = word boundary),2.87,8.34,27.98,1.95,0.0117
+127,fw_freq__fw,function words,fw_freq,fw:’,frequency of the function word '’',,2.39,7.69,,0.0051
+128,dep_dirdist__dd_nummod_R_1,dependency n-grams,dep_dirdist,dd:nummod|R|1,"'nummod' dependent after (right of) its head, adjacent (distance 1)",1.59,19.8,3.13,3.98,0.0125
+129,delex_n4__n4_NOUN_NOUN_NOUN_VERB,delexicalised text,delex_n4,n4:NOUN NOUN NOUN VERB,"delexicalised text (content words -> POS, function words kept): 'NOUN NOUN NOUN VERB'",2.91,0.93,1.44,0.4,0.0061
+130,fw_pos__n3_C_IN_IN,function words,fw_pos,n3:C IN IN,"function-word skeleton 'C IN IN' (function words as Penn tags, C = content word, P = punctuation)",2.62,0.04,7.35,5.04,0.0093
+131,fw_freq__fw_with,function words,fw_freq,fw:with,frequency of the function word 'with',6.79,1.9,10.43,4.23,0.0093
+132,fw_ngrams__n2_i_was,function words,fw_ngrams,n2:i was,function words 'i was' in a row once content words are removed,2.64,0.42,10.2,2.73,0.0061
+133,delex_n4__n4_the_NOUN_on_the,delexicalised text,delex_n4,n4:the NOUN on the,"delexicalised text (content words -> POS, function words kept): 'the NOUN on the'",0.62,4.29,0.51,2.71,0.0088
+134,delex_n4__n4_VERB_a_NOUN_NOUN,delexicalised text,delex_n4,n4:VERB a NOUN NOUN,"delexicalised text (content words -> POS, function words kept): 'VERB a NOUN NOUN'",2.93,1.29,2.96,2.23,0.005
+135,delex_n3__n3_the_NOUN_NOUN,delexicalised text,delex_n3,n3:the NOUN NOUN,"delexicalised text (content words -> POS, function words kept): 'the NOUN NOUN'",1.26,8.38,18.53,11.28,0.0218
+136,fw_pos__n2_C_CC,function words,fw_pos,n2:C CC,"function-word skeleton 'C CC' (function words as Penn tags, C = content word, P = punctuation)",7.08,6.0,5.56,23.0,0.0497
+137,fw_pos__n2_DT_P,function words,fw_pos,n2:DT P,"function-word skeleton 'DT P' (function words as Penn tags, C = content word, P = punctuation)",1.6,7.47,4.82,10.67,0.0128
+138,fw_context__ctx_m_cop_ADJ,function words,fw_context,ctx:’m|cop|ADJ,'’m' used as 'cop' of a ADJ,,1.69,,,0.0025
+139,fw_ngrams__n2_BOS_that,function words,fw_ngrams,n2:<s> that,function words '[sentence start] that' in a row once content words are removed,3.16,4.91,1.02,15.39,0.0081
+140,dep_paths__p3_root_xcomp_mark,dependency trees,dep_paths,p3:root/xcomp/mark,relation path 'root' > 'xcomp' > 'mark' (grandparent > parent > child),13.07,4.66,7.08,4.61,0.0253
+141,delex_n2__n2_whether_the,delexicalised text,delex_n2,n2:whether the,"delexicalised text (content words -> POS, function words kept): 'whether the'",2.51,3.88,5.25,3.1,0.0066
+142,dep_paths__p_nsubj_compound,dependency trees,dep_paths,p:nsubj/compound,a 'compound' dependent of a word that is itself 'nsubj',3.6,4.41,21.4,15.46,0.0201
+143,pos_n3__n3_NOUN_NOUN_ADP,POS n-grams,pos_n3,n3:NOUN NOUN ADP,part-of-speech sequence 'NOUN NOUN ADP',0.47,2.35,32.03,14.68,0.0335
+144,deprel_n2__n2_compound_nsubj,dependency n-grams,deprel_n2,n2:compound nsubj,dependency relations of consecutive words 'compound nsubj',2.8,6.08,22.2,14.14,0.0223
+145,pos_n3__n3_BOS_PRON_VERB,POS n-grams,pos_n3,n3:<s> PRON VERB,part-of-speech sequence '[sentence start] PRON VERB',4.29,3.12,27.92,4.36,0.0257
+146,delex_n2__n2_NOUN_have,delexicalised text,delex_n2,n2:NOUN have,"delexicalised text (content words -> POS, function words kept): 'NOUN have'",2.78,1.67,5.46,2.3,0.0063
+147,fw_char__c2_fo,function words,fw_char,c2:fo,letters 'fo' inside function words (_ = word boundary),3.63,10.53,20.52,2.9,0.0152
+148,delex_n3__n3_ADJ_NOUN_in,delexicalised text,delex_n3,n3:ADJ NOUN in,"delexicalised text (content words -> POS, function words kept): 'ADJ NOUN in'",4.72,6.49,1.99,5.89,0.0188
+149,delex_n2__n2_as_an,delexicalised text,delex_n2,n2:as an,"delexicalised text (content words -> POS, function words kept): 'as an'",2.67,0.58,1.8,0.76,0.0046
+150,fw_freq__fw_s,function words,fw_freq,fw:’s,frequency of the function word '’s',,32.55,12.13,,0.0149
+151,clause__cl_pass_main,dependency trees,clause,cl:pass:main,share of passive main clauses,6.46,16.13,49.32,3.53,0.0226
+152,fw_char__c2_wh,function words,fw_char,c2:wh,letters 'wh' inside function words (_ = word boundary),11.87,8.66,3.77,12.69,0.0216
+153,pos_n2__n2_BOS_ADV,POS n-grams,pos_n2,n2:<s> ADV,part-of-speech sequence '[sentence start] ADV',21.09,6.01,32.53,3.96,0.0106
+154,grel__gr_ADJ_conj_ADJ_R,dependency trees,grel,gr:ADJ>conj>ADJ|R,"ADJ attached to a ADJ as 'conj', placed after the ADJ",1.03,3.29,10.44,5.24,0.0199
+155,delex_n3__n3_i_VERB_that,delexicalised text,delex_n3,n3:i VERB that,"delexicalised text (content words -> POS, function words kept): 'i VERB that'",38.37,9.36,1.28,1.91,0.0147
+156,delex_n3__n3_ADJ_PUNCT_ADJ,delexicalised text,delex_n3,n3:ADJ PUNCT ADJ,"delexicalised text (content words -> POS, function words kept): 'ADJ PUNCT ADJ'",0.89,1.0,4.98,10.18,0.008
+157,dep_paths__p3_obj_acl_relcl_obj,dependency trees,dep_paths,p3:obj/acl:relcl/obj,relation path 'obj' > 'acl:relcl' > 'obj' (grandparent > parent > child),11.52,0.91,7.77,2.16,0.0086
+158,cfg_rules__rule_S_to_NP_VP,constituency,cfg_rules,rule:S -> NP VP .,constituency rule S -> NP VP .,13.0,18.14,38.81,34.26,0.0191
+159,fw_ngrams__n2_this_because,function words,fw_ngrams,n2:this because,function words 'this because' in a row once content words are removed,3.01,51.48,1.82,1.32,0.0238
+160,delex_n4__n4_VERB_for_the_NOUN,delexicalised text,delex_n4,n4:VERB for the NOUN,"delexicalised text (content words -> POS, function words kept): 'VERB for the NOUN'",0.68,2.37,1.14,1.46,0.0069
+161,delex_n2__n2_ADV_i,delexicalised text,delex_n2,n2:ADV i,"delexicalised text (content words -> POS, function words kept): 'ADV i'",19.18,3.08,2.43,0.9,0.0113
+162,pos_n3__n3_ADV_PUNCT_EOS,POS n-grams,pos_n3,n3:ADV PUNCT </s>,part-of-speech sequence 'ADV PUNCT [sentence end]',7.37,4.83,16.08,1.97,0.0188
+163,delex_n2__n2_BOS_on,delexicalised text,delex_n2,n2:<s> on,"delexicalised text (content words -> POS, function words kept): '[sentence start] on'",3.95,11.28,0.73,0.93,0.0279
+164,fw_pos__n3_BOS_C_P,function words,fw_pos,n3:<s> C P,"function-word skeleton '[sentence start] C P' (function words as Penn tags, C = content word, P = punctuation)",47.53,3.92,20.55,5.48,0.0088
+165,fw_char__c2_y,function words,fw_char,c2:_y,letters '_y' inside function words (_ = word boundary),9.93,11.39,1.44,2.99,0.0382
+166,fw_freq__fw_s_,function words,fw_freq,fw:s,frequency of the function word 's',1.88,13.27,0.26,17.37,0.0084
+167,deprel_n2__n2_compound_punct,dependency n-grams,deprel_n2,n2:compound punct,dependency relations of consecutive words 'compound punct',6.49,1.79,22.43,6.25,0.022
+168,pos_n3__n3_DET_NOUN_PRON,POS n-grams,pos_n3,n3:DET NOUN PRON,part-of-speech sequence 'DET NOUN PRON',19.59,3.89,11.26,3.17,0.0147
+169,delex_n3__n3_to_VERB_NOUN,delexicalised text,delex_n3,n3:to VERB NOUN,"delexicalised text (content words -> POS, function words kept): 'to VERB NOUN'",6.29,2.03,7.6,0.98,0.0196
+170,delex_n4__n4_NUM_NOUN_ADV_PUNCT,delexicalised text,delex_n4,n4:NUM NOUN ADV PUNCT,"delexicalised text (content words -> POS, function words kept): 'NUM NOUN ADV PUNCT'",1.56,0.34,0.01,0.51,0.0121
+171,delex_n3__n3_my_NOUN_PUNCT,delexicalised text,delex_n3,n3:my NOUN PUNCT,"delexicalised text (content words -> POS, function words kept): 'my NOUN PUNCT'",2.56,2.02,0.68,1.33,0.0071
+172,cfg_rules__rule_S_to_PP_NP_VP_,constituency,cfg_rules,rule:S -> PP NP VP,constituency rule S -> PP NP VP,24.42,0.67,4.67,3.33,0.0129
+173,fw_pos__n3_DT_C_WDT,function words,fw_pos,n3:DT C WDT,"function-word skeleton 'DT C WDT' (function words as Penn tags, C = content word, P = punctuation)",20.24,0.4,6.64,4.95,0.0134
+174,pos_n3__n3_ADJ_NOUN_CCONJ,POS n-grams,pos_n3,n3:ADJ NOUN CCONJ,part-of-speech sequence 'ADJ NOUN CCONJ',3.87,3.28,1.59,7.86,0.0249
+175,delex_n2__n2_my_NOUN,delexicalised text,delex_n2,n2:my NOUN,"delexicalised text (content words -> POS, function words kept): 'my NOUN'",13.38,2.9,0.95,4.89,0.0105
+176,fw_char__c4_een,function words,fw_char,c4:een_,letters 'een_' inside function words (_ = word boundary),1.29,3.38,10.02,0.29,0.0077
+177,dep_subtrees__st_VERB_nsubj_advmod_H_obj_advcl,dependency trees,dep_subtrees,st:VERB[nsubj advmod H obj advcl],VERB with its dependents in this order: nsubj advmod H obj advcl (H = the VERB itself),0.98,3.67,1.07,1.94,0.007
+178,delex_n3__n3_on_NUM_PROPN,delexicalised text,delex_n3,n3:on NUM PROPN,"delexicalised text (content words -> POS, function words kept): 'on NUM PROPN'",,11.57,5.05,0.42,0.0052
+179,delex_n4__n4_the_NOUN_of_PROPN,delexicalised text,delex_n4,n4:the NOUN of PROPN,"delexicalised text (content words -> POS, function words kept): 'the NOUN of PROPN'",1.45,2.64,23.85,2.19,0.0115
+180,deprel_n3__n3_acl_case_det,dependency n-grams,deprel_n3,n3:acl case det,dependency relations of consecutive words 'acl case det',0.51,12.89,33.84,1.98,0.0121
+181,delex_n4__n4_the_NOUN_of_the,delexicalised text,delex_n4,n4:the NOUN of the,"delexicalised text (content words -> POS, function words kept): 'the NOUN of the'",4.8,6.21,5.85,4.76,0.0201
+182,delex_n1__n1_they,delexicalised text,delex_n1,n1:they,frequency of the function word 'they' (delexicalised unigram),4.42,3.94,1.23,2.63,0.0274
+183,fw_ngrams__n3_the_in_this,function words,fw_ngrams,n3:the in this,function words 'the in this' in a row once content words are removed,1.05,0.52,2.96,1.8,0.0069
+184,pos_n2__n2_NOUN_DET,POS n-grams,pos_n2,n2:NOUN DET,part-of-speech sequence 'NOUN DET',13.77,1.97,7.92,2.48,0.0058
+185,fw_context__ctx_they_nsubj_VERB,function words,fw_context,ctx:they|nsubj|VERB,'they' used as 'nsubj' of a VERB,4.61,2.6,2.41,1.58,0.0237
+186,pos_n2__n2_NUM_ADP,POS n-grams,pos_n2,n2:NUM ADP,part-of-speech sequence 'NUM ADP',1.32,4.38,6.86,1.14,0.0101
+187,deprel_n3__n3_nmod_punct_EOS,dependency n-grams,deprel_n3,n3:nmod punct </s>,dependency relations of consecutive words 'nmod punct [sentence end]',6.1,3.48,10.75,11.08,0.02
+188,fw_char__c3_on,function words,fw_char,c3:_on,letters '_on' inside function words (_ = word boundary),15.23,0.18,8.55,10.11,0.0305
+189,fw_pos__n2_BOS_PRP,function words,fw_pos,n2:<s> PRP,"function-word skeleton '[sentence start] PRP' (function words as Penn tags, C = content word, P = punctuation)",1.69,13.41,38.91,8.52,0.0298
+190,deprel_n3__n3_advcl_det_obj,dependency n-grams,deprel_n3,n3:advcl det obj,dependency relations of consecutive words 'advcl det obj',0.43,1.19,0.21,1.54,0.0118
+191,fw_char__c4_to,function words,fw_char,c4:_to_,letters '_to_' inside function words (_ = word boundary),8.02,2.79,12.8,2.05,0.0229
+192,delex_n1__n1_for,delexicalised text,delex_n1,n1:for,frequency of the function word 'for' (delexicalised unigram),4.66,10.32,19.87,1.53,0.0142
+193,dep_dirdist__dd_aux_L_1,dependency n-grams,dep_dirdist,dd:aux|L|1,"'aux' dependent before (left of) its head, adjacent (distance 1)",4.79,4.65,5.75,11.33,0.041
+194,fw_ngrams__n2_the_the,function words,fw_ngrams,n2:the the,function words 'the the' in a row once content words are removed,1.34,4.68,14.31,2.16,0.0136
+195,dep_paths__p3_obj_nmod_case,dependency trees,dep_paths,p3:obj/nmod/case,relation path 'obj' > 'nmod' > 'case' (grandparent > parent > child),2.04,6.52,11.92,5.69,0.0301
+196,deprel_n3__n3_punct_compound_compound,dependency n-grams,deprel_n3,n3:punct compound compound,dependency relations of consecutive words 'punct compound compound',2.1,0.9,3.06,0.88,0.0114
+197,delex_n2__n2_VERB_the,delexicalised text,delex_n2,n2:VERB the,"delexicalised text (content words -> POS, function words kept): 'VERB the'",7.14,6.66,12.58,7.66,0.0241
+198,dep_subtrees__st_NOUN_det_H_conj,dependency trees,dep_subtrees,st:NOUN[det H conj],NOUN with its dependents in this order: det H conj (H = the NOUN itself),0.53,0.32,0.7,0.09,0.0102
+199,grel__gr_PROPN_case_PART_R,dependency trees,grel,gr:PROPN>case>PART|R,"PART attached to a PROPN as 'case', placed after the PROPN",2.57,2.4,27.62,6.0,0.0241
+200,fw_pos__n3_C_P_POS,function words,fw_pos,n3:C P POS,"function-word skeleton 'C P POS' (function words as Penn tags, C = content word, P = punctuation)",2.02,13.9,0.96,12.05,0.0073
